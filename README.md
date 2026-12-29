@@ -4,7 +4,7 @@ Does adding a dynamics model to an EKF improve a quadcopter's state estimate?
 Over [N] flights, the model-aided EKF changed position RMSE by XX % and
 velocity RMSE by XX % compared with EKF3.
 
-<!-- [![Flight test](docs/img/cover.jpg)](https://youtu.be/[id])
+[![Flight test](docs/img/cover.jpg)](https://youtu.be/[id])
 
 ## My contribution
 
