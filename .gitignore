@@ -1,55 +1,19 @@
-# Prerequisites
-*.d
+# Python
+.venv/
+__pycache__/
+*.pyc
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# Logs de vuelo: pesan mucho y llevan tu posición GPS
+*.BIN
+*.tlog
+logs/
+data/raw/
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# STM32CubeIDE
+Debug/
+Release/
+.metadata/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# Contraseñas y claves
+.env
+*.pem
